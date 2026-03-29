@@ -1,0 +1,453 @@
+@import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "League Spartan", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: normal;
+}
+
+:root {
+  --colorOlive: rgb(145, 111, 1);
+  --colorHeader: #222;
+  --colorParagraph: rgb(71, 53, 29);
+  --colorBody: rgb(250, 249, 248);
+  --colorShadow: rgba(39, 33, 1, 0.26);
+  --colorLink: #1a1a1a;
+  --colorStar: rgb(177, 145, 57);
+}
+
+h1 {
+  font-size: 50px;
+  line-height: 64px;
+  color: var(--colorHeader);
+  text-transform: capitalize;
+}
+
+h2 {
+  font-size: 46px;
+  line-height: 54px;
+  color: var(--colorHeader);
+  text-transform: capitalize;
+}
+h4 {
+  font-size: 20px;
+  color: var(--colorHeader);
+  text-transform: capitalize;
+}
+h6 {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--colorHeader);
+  text-transform: capitalize;
+}
+
+p {
+  font-size: 16px;
+  color: var(--colorParagraph);
+  margin: 15px 0px 20px 0;
+}
+
+.section-p1 {
+  padding: 40px 80px;
+}
+.section-m1 {
+  padding: 40px 0px;
+}
+ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+}
+
+.logo {
+  width: 200px;
+  max-height: 100px;
+  flex: 1;
+}
+
+body {
+  width: 100%;
+  margin: 0 auto;
+  background-color: var(--colorBody);
+}
+
+.main {
+  width: 80%;
+  margin: 0 auto;
+}
+.header {
+  width: 100%;
+  margin: 0 auto;
+  background: var(--colorBody);
+  box-shadow: 5px 0px 5px var(--colorShadow);
+  position: sticky;
+  top: 0;
+  left: 0;
+  z-index: 999;
+}
+
+.nav-container {
+  width: 80%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ul-navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  flex: 3;
+}
+.ul-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  flex: 1;
+}
+
+.right-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-link {
+  text-transform: capitalize;
+  font-size: 1.3em;
+  font-weight: bold;
+  color: var(--colorLink);
+  transition: all 0.5s ease-in-out;
+  position: relative;
+}
+
+.nav-container .nav-link:hover {
+  color: var(--colorOlive);
+}
+
+.nav-container .nav-link:hover,
+.nav-container a.active {
+  color: var(--colorOlive);
+}
+
+.nav-container .nav-link.active::after,
+.nav-container .nav-link:hover::after {
+  content: "";
+  width: 40%;
+  height: 4px;
+  background: var(--colorOlive);
+  position: absolute;
+  left: 0px;
+  bottom: -4px;
+}
+
+/* HOME PAGE */
+.hero {
+  width: 100%;
+  height: 90vh;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 0 auto;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  padding: 0px 0px 0px 150px;
+}
+.hero-img {
+  width: 100%;
+  height: 100%;
+  padding: 50px 50px 0px 0px;
+  margin: auto;
+}
+
+.h-img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-btn {
+  background: transparent;
+  background-image: url(img/feature/brush.png);
+  background-size: cover;
+  background-position: top 30% left 0;
+  width: 230px;
+  height: 80px;
+  border: none;
+  font-size: 2em;
+  text-align: center;
+  cursor: pointer;
+  padding: 25px 30px 20px 15px;
+  transition: all 0.5s ease;
+  text-transform: capitalize;
+}
+
+.hero-btn:hover {
+  opacity: 0.9;
+}
+
+.hero-content h4 {
+  margin-bottom: 10px;
+}
+.hero-content h2 {
+  text-transform: capitalize;
+}
+.hero-content h1 {
+  margin-bottom: 10px;
+  text-transform: capitalize;
+  color: var(--colorOlive);
+  margin-bottom: 0;
+}
+.hero-content p {
+  margin: 10px 0px 15px 0px;
+}
+
+/* FEATURE SECTION */
+
+.feature {
+  display: grid;
+  grid-template-columns: repeat(6,1fr);
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border-top: 2px solid var(--colorShadow);
+  border-bottom: 2px solid var(--colorShadow);
+  border-radius: 20px;
+  padding: 30px;
+}
+
+.f-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--colorBody);
+  padding: 20px;
+  max-width: 250px;
+  max-height: 200px;
+  box-shadow: 1px 1px 5px var(--colorShadow);
+  border-radius: 3px;
+}
+
+.f-box img {
+  width: 80px;
+  min-height: 90px;
+  height: 100%;
+  display: block;
+  padding: 0 0 10px 0;
+}
+
+.f-box h4 {
+  text-transform: capitalize;
+  border:2px solid rgba(134, 96, 8, 0.692);
+  border-radius: 15px 0px 15px 15px;
+  padding: 10px;
+  color: var(--colorParagraph);
+  font-weight: 600;
+}
+
+
+/* SECTION PRODUCT */
+.f-products {
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.product-container{
+    
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 10px;
+}
+.product{
+    background: var(--colorBody);
+    box-shadow: 2px 1px 4px var(--colorShadow);
+    padding: 10px;
+    border-radius:5px;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    transition: all 0.5s ease-in-out;
+}
+
+.product:hover{
+
+    box-shadow: 5px 5px 5px #1a1a1a23;
+}
+.product img{
+    width: 100%;
+    height: 100%;
+    height: 400px;
+    background-position: center;
+    background-size: cover;
+}
+.product-desc span{
+    color: #222;
+    padding: 5px 10px;
+    display: inline-block;
+    font-size: 1.1em;
+    background: #cc9;
+    border-radius: 15px 0px 15px 15px;
+}
+.product-desc h4{
+    padding: 10px 0px;
+    font-weight: 600;
+}
+
+.product-desc .rate .fa-star{
+    color: var(--colorStar)
+}
+
+.product-desc .price{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0px;
+}
+.price h4{
+    color: var(--colorOlive);
+}
+
+.price button{
+    background: var(--colorOlive);
+    color: var(--colorBody);
+    padding: 10px ;
+    border: none;
+    cursor: pointer;
+    border-radius: 100px 0px 100px 100px;
+    width: 40px;
+    height: 40px;
+    transition: all 0.5s ease;
+    
+    
+}
+
+.price .fa{
+    font-size: 1.5em;
+}
+
+.price button:hover{
+    opacity: .8;
+}
+
+.banner{
+    width: 100%;
+    height: 300px;
+    background: linear-gradient(45deg , var(--colorOlive),rgba(115, 255, 0, 0.164));
+    margin: 40px 0px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.banner h2{
+    color: rgb(255, 255, 218);
+    font-size: 3em;
+    text-shadow: 2px 2px 5px #1a1a1a3a;
+}
+.banner h2 span{
+    color: rgb(130, 28, 139);
+    font-weight: 800;
+    text-shadow: none;
+}
+.banner h4{
+    color: rgb(245, 243, 245);
+    font-size: 1.5em;
+    margin: 10px 0px;
+    text-shadow: 2px 2px 5px #1a1a1a3a;
+}
+
+.button{
+    width: 200px;
+    height: 50px;
+    background: var(--colorOlive);
+    border:none;
+    color: var(--colorBody);
+    border-radius: 100px 0px 100px 100px;
+    font-size: 1.2em;
+    cursor: pointer;
+    margin: 30px 0px;
+    font-weight: 600;
+    transition: all 0.5s ease-in-out;
+
+
+}
+.button:hover{
+    opacity: .7;
+}
+
+
+/* SMALL BANNER CARDS */
+
+.sm-card{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  padding: 20px;
+}
+.card1{
+  background-image: url(img/c1.png);
+  width: 100%;
+  min-height: 400px;
+  background-size: cover;
+  background-position: top 25% left 0;
+  border-radius: 30px 0px 30px 30px;
+  display: flex;
+  flex-direction: column;
+  padding: 50px;
+  align-items: flex-start;
+  justify-content: flex-end;
+  border: 5px solid var(--colorBody);
+  box-shadow: 2px 2px 5px var(--colorShadow);
+  
+}
+.sm-card div:last-child{
+  background-image: url(img/c2.jpg);
+}
+.card1 h2{
+  color: var(--colorHeader);
+  background: rgba(255, 255, 251, 0.712);
+  padding: 0px 10px;
+  backdrop-filter: blur(10px);
+  border-radius: 20px 20px 20px 0px;
+}
+.card1 h4{
+  color: rgb(167, 128, 2);
+  padding: 10px;
+  backdrop-filter: blur(10px);
+  border-radius: 20px 20px 20px 0px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  background: rgba(255, 255, 251, 0.986);
+}
+
+.card1 p{
+  color: var(--colorBody);
+  margin: 0;
+  padding: 10px;
+  backdrop-filter: blur(10px);
+  border-radius: 20px 20px 20px 0px;
+  font-size: 1.3em;
+}
